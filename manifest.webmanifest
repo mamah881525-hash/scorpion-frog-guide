@@ -1,0 +1,17 @@
+{
+  "name": "蠍子與青蛙看展故事",
+  "short_name": "看展故事",
+  "description": "臺中市立美術館「蠍子與青蛙」展的非官方看展導覽",
+  "lang": "zh-Hant",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ff8d73",
+  "theme_color": "#17324d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
