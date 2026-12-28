@@ -1,10 +1,10 @@
 // 改版時把版本號加一，手機就會清掉舊快取。
-const VERSION = 'sf-v2';
+const VERSION = 'sf-v3';
 const FONTS = 'sf-fonts';
 const FILES = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, {cache: 'reload'})))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
@@ -21,7 +21,7 @@ self.addEventListener('fetch', e => {
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
       const cache = await caches.open(VERSION), saved = await cache.match('./');
-      const net = fetch(req).then(r => { if (r.ok) cache.put('./', r.clone()); return r; });
+      const net = fetch(req.url, {cache: 'no-cache'}).then(r => { if (r.ok) cache.put('./', r.clone()); return r; });
       if (!saved) return net;
       net.catch(() => {});
       return Promise.race([net, new Promise(ok => setTimeout(ok, 3000, saved))]).catch(() => saved);
