@@ -1,5 +1,5 @@
 // 改版時把版本號加一，手機就會清掉舊快取。
-const VERSION = 'sf-v1';
+const VERSION = 'sf-v2';
 const FONTS = 'sf-fonts';
 const FILES = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
