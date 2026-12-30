@@ -1,6 +1,6 @@
 // 改版時把版本號加一；data.js 有改，index.html 裡的 data.js?v= 也要一起加。
-const VERSION = 'tf27-v1';
-const FILES = ['./', 'data.js?v=1', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const VERSION = 'tf27-v2';
+const FILES = ['./', 'data.js?v=1', 'audio.js?v=1', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, {cache: 'reload'})))).then(() => self.skipWaiting()));

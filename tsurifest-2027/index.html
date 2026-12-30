@@ -72,6 +72,7 @@ ol.go{margin:0;padding:0;list-style:none;display:grid;gap:0}ol.go li{border-top:
 <div id="show" role="dialog" aria-modal="true" aria-label="給店員看的日文"></div>
 <div id="zoom"></div><div id="toast" role="status"></div>
 <script src="data.js?v=1"></script>
+<script src="audio.js?v=1"></script>
 <script>
 'use strict';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -187,12 +188,17 @@ const TALK=[['先開口',[
 ['トイレはどこですか？','洗手間在哪裡？'],
 ['再入場できますか？','可以再入場嗎？']]]];
 const ANS=[['はい・あります','是／有'],['いいえ・ありません','不是／沒有'],['売り切れました','賣完了'],['近日発売です','快上市了'],['まだ決まっていません','還沒決定'],['写真はOKです','可以拍照'],['写真はNGです','不可以拍照'],['少し待ってください','請稍等']];
-let lastFocus;
-function show(ja,zh){lastFocus=document.activeElement;const s=$('#show'),sp='speechSynthesis'in window;
+let lastFocus,au,auUrl;
+/* 播放網站內附的錄音，不靠手機的語音功能 */
+function stopSay(){if(au){au.onended=au.onerror=null;au.pause();au=null}if(auUrl){URL.revokeObjectURL(auUrl);auUrl=null}}
+function say(id,b){if(au){stopSay();b.textContent='播放日文';return}
+ const fail=()=>{stopSay();b.textContent='播放日文';toast('沒有播出來，請再按一次，或直接給店員看文字')};
+ try{auUrl=URL.createObjectURL(new Blob([bytes(','+AU[id])],{type:'audio/mpeg'}));au=new Audio(auUrl);au.onended=()=>{stopSay();b.textContent='再播一次'};au.onerror=fail;b.textContent='停止';const me=au;au.play().catch(()=>{if(au===me)fail()})}catch{fail()}}
+function show(ja,zh,id=ja.replace(/\n/g,'')){lastFocus=document.activeElement;const s=$('#show'),sp=typeof AU!=='undefined'&&AU[id];stopSay();
  s.innerHTML=`<div class="row" style="justify-content:space-between"><button data-x>關閉</button>${sp?'<button data-say>播放日文</button>':''}</div><div class="ja" lang="ja">${esc(ja)}</div><p class="zh">${esc(zh)}</p><div><p class="zh" lang="ja">↓ お答えをタッチしてください（請店員點這裡回答）</p><p class="got" aria-live="polite"></p><div class="ans">${ANS.map((a,i)=>`<button lang="ja" data-a="${i}" aria-pressed="false">${a[0]}</button>`).join('')}</div></div>`;
  s.classList.add('on');document.body.style.overflow='hidden';$('[data-x]',s).focus();
- s.onclick=e=>{const b=e.target.closest('button');if(!b)return;if('x'in b.dataset)hide();else if('say'in b.dataset){const u=new SpeechSynthesisUtterance(ja.replace(/\n/g,' '));u.lang='ja-JP';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}else{$$('[data-a]',s).forEach(x=>x.setAttribute('aria-pressed',x===b));$('.got',s).textContent='店員回答：'+ANS[b.dataset.a][1]}}}
-function hide(){$('#show').classList.remove('on');document.body.style.overflow='';lastFocus?.focus?.()}
+ s.onclick=e=>{const b=e.target.closest('button');if(!b)return;if('x'in b.dataset)hide();else if('say'in b.dataset)say(id,b);else{$$('[data-a]',s).forEach(x=>x.setAttribute('aria-pressed',x===b));$('.got',s).textContent='店員回答：'+ANS[b.dataset.a][1]}}}
+function hide(){stopSay();$('#show').classList.remove('on');document.body.style.overflow='';lastFocus?.focus?.()}
 
 /* 時程 */
 const V={D:'DAIWA 舞台 C-505',S:'SHIMANO 舞台 A-501',P:'PR 舞台',G:'釣りの学校',C:'拋投區'};
@@ -265,7 +271,7 @@ talk(){return['日文溝通卡',`<p class="small soft">點一句就放大，直�
 sched(){const n=jst(),d=flt.day||n.d||'22',o=flt.only;const l=EV.filter(e=>e.d===d&&(!o||(o==='hot'?e.hot:star[e.id])));return['舞台時程',`${chips([['22','1/22 五'],['23','1/23 六'],['24','1/24 日']],d,'day')}${chips([['','全部'],['hot','新品相關'],['star','想看的']],o||'','only')}<section class="card" style="gap:0">${l.map(e=>evRow(e,n)).join('')||'<p>還沒有。點星號就會加進來。</p>'}</section><p class="small soft">EVERGREEN 在 1/23、24 另有鐵板講座（佐藤統洋），時間未公布。釣りの学校約 60 席，不用預約。時程可能變動，出發前再看官方版。</p>${out(L.sch,'官方時程 PDF','wide')}`]},
 map(){const m=(b,t,n)=>`<a href="${fx(b,n)}"><span class="plate">${b}</span>${t}</a>`;return['地圖與連結',`<section class="card"><h2>位置關係示意</h2><p class="small soft">依官方地圖（12/18 版）簡化，不照比例。詳細位置看官方 PDF。</p><p class="small">最裡面一排大廠，由左到右（可左右滑）</p><div class="strip">${m('D-507','VARIVAS')}${m('D-506','富士工業')}${m('C-505','DAIWA','DAIWA')}${m('B-504','EVERGREEN')}${m('B-503','Megabass')}${m('B-502','XBRAID')}${m('A-501','SHIMANO')}</div><div class="map"><a class="hot" href="#booths/G">左邊<br>限定品特設區<br>G-01～G-10</a><a href="#booths">中間<br>一般展位<br>點這裡查攤位</a><div>右邊<br>釣種別スタジアム<br>PR 舞台<br>拋投區</div><div class="door">再入場口</div><div class="door">▲ 正門入口</div><div class="door">再入場口</div></div></section><section class="card"><h2>官方檔案</h2><p class="small soft">會場網路可能很慢，出發前先打開並存到手機。</p><div class="tiles">${out(L.map,'會場地圖 PDF','main')}${out(L.std,'スタジアム地圖 PDF')}${out(L.sch,'時程 PDF')}${out(L.list,'官方參展名單')}${out(L.tick,'票券')}${out(L.acc,'Google 地圖')}</div></section>`]},
 info(){return['規則與設定',`<section class="card"><h2>票價</h2><dl><dt>金票</dt><dd>7,000 円，三天，含 1/22 上午</dd><dt>週五票</dt><dd>預售 1,600 円／當日 1,800 円</dd><dt>單日票</dt><dd>預售 2,000 円／當日 2,200 円</dd><dt>雙人票</dt><dd>預售 3,800 円／當日 4,200 円</dd></dl><p class="small soft">預售到 1/21。離場前蓋章，當天可以再入場。</p>${out(L.tick,'官方票券頁')}</section><section class="card"><h2>特設區付款</h2><p>現金、Visa、Master、JCB、Amex、Diners、Discover、銀聯、QUICPay，以及 PayPay、d払い、au PAY、楽天ペイ、WeChat Pay、Alipay+ 等 QR 支付。</p><p class="small soft">這是特設販售區的說明。一般攤位各自不同，マルキユー的限定小包只收現金，所以要帶現金。</p></section><section class="card"><h2>拍照規則</h2><p>會場可以拍照、錄影，但要遵守每一家自己的規定。不可以商業拍攝、不可以用腳架或長時間佔位拍攝。</p><p>要放進公司報告，建議先給店員看這張卡。</p><button class="btn" data-talk="0.3">問：照片可以放進公司報告嗎</button></section>
- <section class="card"><h2>設定</h2><label class="f">記錄人姓名（合併紀錄時用來分辨）<input data-cfg="by" value="${esc(cfg.by)}"></label><div><p class="small soft">畫面</p>${seg([['auto','跟手機'],['light','亮'],['dark','暗']],cfg.theme,'theme')}</div><div><p class="small soft">字級</p>${seg([['16','小'],['17','中'],['20','大'],['23','特大']],String(cfg.fs),'fs')}</div></section><section class="card"><h2>加到主畫面</h2><p>iPhone：用 Safari 打開，按分享，選「加入主畫面」。Android：Chrome 選單選「安裝應用程式」。打開過一次後，沒網路也能用。</p></section><section class="card"><h2>這份資料怎麼來的</h2><p>參展名單來自官方網站，品項來自各家官網與釣具媒體，整理日是 2026/12/30。官方說 313 家，名單實際列出 303 家。非官方製作，價格、數量和時程以現場為準。</p><p class="small soft">有限定品標示的 192 家裡，${EX.filter(e=>e.l&&!byEx[e.id]).length} 家沒有查到限定品內容，所以都列成要現場問。</p></section>`]},
+ <section class="card"><h2>設定</h2><label class="f">記錄人姓名（合併紀錄時用來分辨）<input data-cfg="by" value="${esc(cfg.by)}"></label><div><p class="small soft">畫面</p>${seg([['auto','跟手機'],['light','亮'],['dark','暗']],cfg.theme,'theme')}</div><div><p class="small soft">字級</p>${seg([['16','小'],['17','中'],['20','大'],['23','特大']],String(cfg.fs),'fs')}</div></section><section class="card"><h2>加到主畫面</h2><p>iPhone：用 Safari 打開，按分享，選「加入主畫面」。Android：Chrome 選單選「安裝應用程式」。打開過一次後，沒網路也能用。</p></section><section class="card"><h2>這份資料怎麼來的</h2><p>參展名單來自官方網站，品項來自各家官網與釣具媒體，整理日是 2026/12/30。官方說 313 家，名單實際列出 303 家。非官方製作，價格、數量和時程以現場為準。</p><p class="small soft">日文語音由 Open JTalk 合成，聲音模型 HTS Voice “Mei”，© MMDAgent Project Team，CC BY 3.0。</p><p class="small soft">有限定品標示的 192 家裡，${EX.filter(e=>e.l&&!byEx[e.id]).length} 家沒有查到限定品內容，所以都列成要現場問。</p></section>`]},
 log(){const ks=Object.keys(rec).filter(k=>has(rec[k])||k[0]==='x'),ph=ks.reduce((n,k)=>n+(rec[k].ph||[]).length,0),its=IT.filter(i=>has(rec['i:'+i.id])),bo=EX.filter(e=>has(rec['b:'+e.id])),fs=finds();
  return['紀錄與匯出',`<section class="card"><h2>匯出</h2><p>${ks.length} 筆紀錄，${ph} 張照片。匯出不會改動或刪除紀錄。</p>${cfg.by?'':'<label class="f">記錄人姓名<input data-cfg="by" placeholder="會寫進報告"></label>'}<button class="btn main wide" data-ex="html">參訪報告（網頁檔，含照片）</button><button class="btn wide" data-ex="zip">整包下載（報告＋表格＋照片原檔）</button><button class="btn wide" data-ex="csv">表格 CSV（Excel 可開）</button><button class="btn wide" data-ex="copy">複製文字紀錄</button><p class="small soft">報告最後會列出還沒得到資訊的品項和攤位。</p></section>
  <section class="card"><h2>和同事合併</h2><p>紀錄只存在各自的手機。同事匯出「合併檔」傳給你，你在這裡匯入，就會併成一份；兩邊寫得不一樣時都會保留。</p><div class="row"><button class="btn" data-ex="json">匯出合併檔</button><label class="btn">匯入合併檔<input type="file" accept=".json,application/json" data-imp></label></div><p class="small soft">合併檔也是備份。換手機或清除瀏覽器資料前，先匯出一份。</p></section>
@@ -329,9 +335,9 @@ $('#app').addEventListener('click',async e=>{const b=e.target.closest('button,[d
  if(d.delp){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='再點一次移除';return}put(key,{ph:R(key).ph.filter(p=>p!==d.delp)});await delP(d.delp).catch(()=>{});return draw(1)}
  if(d.delx){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='再點一次，刪除這筆和照片';return}const r=rec[d.delx];for(const p of r.ph||[])await delP(p).catch(()=>{});delete rec[d.delx];save('rec',rec);location.replace('#ex/'+r.x);return}
  if(d.talk){const[x,y]=d.talk.split('.');return show(...TALK[x][1][y])}
- if('find'in d){const i=ITM[h[1]];return show(`この商品を探しています。\n「${i.ja}」\nどこにありますか？`,`我在找這個商品：${i.zh}。請問在哪裡？`)}
- if('ask'in d)return show('この商品について教えてください。\n① 価格はいくらですか？\n② 発売日はいつですか？\n③ 写真を撮ってもいいですか？\n\n紙か、このスマホのメモに\n書いてもらえると助かります。','請告訴我這個商品的：①價格 ②上市日 ③可不可以拍照。麻煩寫在紙上。');
- if('newlim'in d)return show('① 新製品はどれですか？\n② 釣りフェス限定の商品はどれですか？\n\n指でさしてください。','①哪一個是新品？②哪一個是釣展限定？請用手指給我看。');
+ if('find'in d){const i=ITM[h[1]];return show(`この商品を探しています。\n「${i.ja}」\nどこにありますか？`,`我在找這個商品：${i.zh}。請問在哪裡？`,'find')}
+ if('ask'in d)return show('この商品について教えてください。\n① 価格はいくらですか？\n② 発売日はいつですか？\n③ 写真を撮ってもいいですか？\n\n紙か、このスマホのメモに\n書いてもらえると助かります。','請告訴我這個商品的：①價格 ②上市日 ③可不可以拍照。麻煩寫在紙上。','ask');
+ if('newlim'in d)return show('① 新製品はどれですか？\n② 釣りフェス限定の商品はどれですか？\n\n指でさしてください。','①哪一個是新品？②哪一個是釣展限定？請用手指給我看。','newlim');
  if(d.theme){cfg.theme=d.theme;save('cfg',cfg);look();return draw(1)}if(d.fs){cfg.fs=+d.fs;save('cfg',cfg);look();return draw(1)}
  if(d.ex)return doExport(d.ex,b);
  if('share'in d)navigator.share({files:[ready.f]}).catch(x=>{if(x.name!=='AbortError')toast('這支手機不能直接分享，請按下載')})});
