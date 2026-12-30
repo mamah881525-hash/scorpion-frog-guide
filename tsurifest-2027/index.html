@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>釣りフェス 2027 參訪攻略</title>
+<meta name="description" content="釣りフェス 2027 in Yokohama 的非官方參訪攻略：新品、限定品、攤位、日文溝通卡與現場紀錄">
+<meta name="theme-color" content="#0b3f4d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="釣展攻略">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{color-scheme:light dark;--fs:17px;
+--bg:light-dark(#edf3f3,#07181d);--card:light-dark(#fff,#10282f);--ink:light-dark(#0b2a33,#e6f0f1);--soft:light-dark(#48626a,#a3bac0);
+--line:light-dark(#c5d4d7,#25444d);--sea:#0b3f4d;--plate:light-dark(#0b3f4d,#d8eef0);--plateink:light-dark(#fff,#07252d);
+--new:light-dark(#0762b0,#7dbdf5);--lim:light-dark(#c22a14,#ff9a86);--free:light-dark(#4d6a00,#bcd862);--ok:light-dark(#06704b,#6fdcae);--warn:light-dark(#8a5200,#f2bd62);--fill:light-dark(#dfeaeb,#1a3942)}
+[data-theme=light]{color-scheme:light}[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}html{font-size:var(--fs);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;padding-bottom:calc(5.4rem + env(safe-area-inset-bottom));overflow-wrap:anywhere}
+[lang=ja]{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic","Meiryo",system-ui,sans-serif}
+button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}
+a{color:var(--new)}:focus-visible{outline:3px solid var(--new);outline-offset:2px}
+h1,h2,h3,p{margin:0;text-wrap:pretty}h1{font-size:1.45rem;line-height:1.3}h2{font-size:1.15rem;line-height:1.35}h3{font-size:1rem}
+header.top{position:sticky;top:0;z-index:5;background:var(--sea);color:#fff;padding:calc(.5rem + env(safe-area-inset-top)) 1rem .5rem;display:flex;align-items:center;gap:.6rem;min-height:3.2rem}
+header.top b{flex:1;font-size:1.05rem;line-height:1.3}header.top button{background:none;border:1px solid #ffffff66;color:#fff;border-radius:8px;min-height:2.6rem;padding:0 .8rem}
+main{max-width:46rem;margin:auto;padding:1rem;display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
+nav.dock{position:fixed;inset:auto 0 0;z-index:6;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom)}
+nav.dock a{flex:1;max-width:9rem;text-align:center;text-decoration:none;color:var(--soft);font-size:.8rem;padding:.45rem 0 .5rem;border-top:3px solid transparent;line-height:1.3}
+nav.dock svg{display:block;margin:0 auto .1rem;width:1.5rem;height:1.5rem}nav.dock a[aria-current]{color:var(--ink);border-color:var(--lim);font-weight:700}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;display:grid;grid-template-columns:minmax(0,1fr);gap:.7rem}
+.soft{color:var(--soft)}.small{font-size:.86rem}.row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:2.9rem;padding:.4rem 1rem;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;text-align:center;line-height:1.3;position:relative;max-width:100%}
+.btn.main{background:var(--plate);color:var(--plateink);border-color:var(--plate);font-weight:700}.btn.wide{width:100%}
+.btn input[type=file]{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.chips{display:flex;gap:.45rem;overflow-x:auto;scrollbar-width:none;margin:0 -1rem;padding:.1rem 1rem}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:2.6rem;padding:0 .9rem;border-radius:99px;border:1.5px solid var(--line);background:var(--card)}
+.chip[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--plate);color:var(--plateink);border-color:var(--plate);font-weight:700}
+.plate{display:inline-block;background:var(--plate);color:var(--plateink);font-weight:800;font-variant-numeric:tabular-nums;border-radius:6px;padding:.1rem .5rem;white-space:nowrap;letter-spacing:.02em}
+.plate.big{white-space:normal;font-size:1.9rem;line-height:1.25;padding:.15rem .7rem;border-radius:8px}
+.tag{font-size:.8rem;font-weight:700;border:1.5px solid;border-radius:6px;padding:0 .4rem;white-space:nowrap;line-height:1.6}
+.t-N{color:var(--new)}.t-L{color:var(--lim)}.t-F{color:var(--free)}.t-ok{color:var(--ok)}.t-warn{color:var(--warn)}.t-X{color:var(--soft)}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}.seg button{min-height:2.9rem;border:0;border-left:1px solid var(--line);background:var(--card);padding:.2rem;line-height:1.25}.seg button:first-child{border-left:0}
+.it{display:grid;grid-template-columns:4.2rem minmax(0,1fr);gap:.8rem;text-decoration:none;color:inherit;padding:.7rem 0;border-top:1px solid var(--line);align-items:start}
+.it .pic{width:4.2rem;height:4.2rem}.pic{border-radius:10px;background:var(--fill);display:grid;place-items:center;overflow:hidden}.pic svg{width:86%;height:86%}.pic img{width:100%;height:100%;object-fit:cover}
+.group>.it:first-of-type{border-top:0}.group>.gh{display:flex;gap:.6rem;align-items:center;text-decoration:none;color:inherit;min-height:2.6rem}.gh b{flex:1;line-height:1.3}
+.hero{height:11rem;grid-template-columns:repeat(auto-fit,minmax(6rem,1fr));padding:0 .5rem}.hero svg{width:100%;height:9.6rem}
+dl{margin:0;display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:.4rem .8rem}dt{color:var(--soft)}dd{margin:0}
+label.f{display:grid;gap:.25rem;font-weight:700}label.f input,label.f textarea,label.f select,.search{font-weight:400;width:100%;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);padding:.6rem .75rem;min-height:2.9rem;font-size:max(16px,1rem)}label.f textarea{min-height:6rem;resize:vertical;line-height:1.55}
+.ph{display:grid;grid-template-columns:repeat(auto-fill,minmax(7.4rem,1fr));gap:.5rem}.ph figure{margin:0;display:grid;gap:.3rem}.ph img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;background:var(--fill);display:block}.ph button{min-height:2.4rem;font-size:.85rem}
+.bar{height:.6rem;border-radius:9px;background:var(--fill);overflow:hidden}.bar i{display:block;height:100%;background:var(--ok)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(9rem,1fr));gap:.6rem}.tiles .btn{min-height:3.6rem;font-weight:700}
+ol.go{margin:0;padding:0;list-style:none;display:grid;gap:0}ol.go li{border-top:1px solid var(--line);padding:.65rem 0}ol.go li:first-child{border:0;padding-top:0}ol.go a{color:inherit;text-decoration:none;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.7rem;align-items:start}
+.ev{display:grid;grid-template-columns:3.6rem minmax(0,1fr) 2.9rem;gap:.6rem;padding:.6rem 0;border-top:1px solid var(--line);align-items:start}.ev time{font-weight:800;font-variant-numeric:tabular-nums}.ev.past{opacity:.55}.ev.now{background:var(--fill);margin:0 -1rem;padding-inline:1rem}.star{width:2.9rem;height:2.9rem;border:0;background:none;font-size:1.5rem;color:var(--warn);line-height:1}
+.strip{display:flex;gap:.4rem;overflow-x:auto;margin:0 -1rem;padding:0 1rem .4rem}.strip a{flex:none;min-width:5.8rem;display:grid;gap:.2rem;justify-items:center;padding:.6rem .5rem;border-radius:8px;background:var(--fill);color:var(--ink);text-decoration:none;font-size:.85rem}
+.map{display:grid;gap:.4rem;grid-template-columns:1fr 1.5fr 1fr;font-size:.85rem;line-height:1.4}.map>*{display:grid;place-items:center;align-content:center;text-align:center;border-radius:8px;padding:.6rem .3rem;background:var(--fill);color:var(--ink);text-decoration:none;min-height:8rem}.map .hot{background:var(--lim);color:light-dark(#fff,#2a0a04);font-weight:700}.map .door{background:none;min-height:0;color:var(--soft);padding:0}
+#show{position:fixed;inset:0;z-index:20;background:#fff;color:#111;display:none;flex-direction:column;padding:calc(1rem + env(safe-area-inset-top)) 1.1rem calc(1rem + env(safe-area-inset-bottom));overflow:auto;gap:1rem}#show.on{display:flex}
+#show .ja{font-size:clamp(1.7rem,7.4vw,3rem);line-height:1.45;font-weight:700;white-space:pre-line;margin:auto 0}#show .zh{color:#555;font-size:1rem}
+#show button{min-height:3.1rem;border-radius:10px;border:2px solid #999;background:#fff;color:#111;padding:.3rem .8rem}#show .ans{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}#show .ans button[aria-pressed=true]{background:#0b3f4d;color:#fff;border-color:#0b3f4d}#show .got{font-size:1.15rem;font-weight:700;min-height:1.8rem}
+#toast{position:fixed;left:50%;bottom:calc(5.8rem + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:.6rem 1rem;border-radius:10px;z-index:30;opacity:0;pointer-events:none;transition:opacity .2s;max-width:88vw;width:max-content}#toast.on{opacity:1}
+#zoom{position:fixed;inset:0;background:#000e;z-index:25;display:none;place-items:center}#zoom.on{display:grid}#zoom img{max-width:100%;max-height:100%}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><button id="back" hidden>返回</button><b id="ttl"></b><button id="fast">日文</button></header>
+<main id="app"></main>
+<nav class="dock" id="dock" aria-label="主選單"></nav>
+<div id="show" role="dialog" aria-modal="true" aria-label="給店員看的日文"></div>
+<div id="zoom"></div><div id="toast" role="status"></div>
+<script src="data.js?v=1"></script>
+<script>
+'use strict';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('tf27-'+k))??d}catch{return d}};
+const save=(k,v)=>{try{localStorage.setItem('tf27-'+k,JSON.stringify(v));return true}catch{toast('手機沒有存進去，空間可能滿了。請先到「紀錄」匯出');return false}};
+let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2800)};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const KIND={N:'新品',L:'限定',F:'免費',X:'其他'},ST={o:['官方或報導已寫明','ok'],m:['只有線索，現場確認','warn'],q:['內容還沒公布，必問','warn']};
+const LIM=['官方沒標示限定品','限定品在自家攤位','限定品在特設販售區','自家攤位和特設區都有限定品'];
+const IS=[['seen','已看'],['buy','已買'],['out','售完'],['none','現場沒有']];
+const EXM=Object.fromEntries(EX.map(e=>[e.id,e])),ITM=Object.fromEntries(IT.map(i=>[i.id,i])),byEx={};IT.forEach(i=>(byEx[i.x]??=[]).push(i));
+const bs=b=>b.replace(/\d+/,n=>n.padStart(4,'0')),cmp=(a,b)=>bs(a)<bs(b)?-1:bs(a)>bs(b)?1:0;
+let rec=load('rec',{}),star=load('star',{}),cfg=load('cfg',{by:'',theme:'auto',fs:17}),flt=load('flt',{k:'',h:'',s:'',q:'',bk:'lim',bh:'',bq:'',day:''});
+const R=k=>rec[k]||{},put=(k,o)=>{rec[k]={...R(k),...o,ts:Date.now(),by:cfg.by||R(k).by||''};return save('rec',rec)};
+const has=r=>!!(r&&(r.st||r.note||r.price||r.date||r.spec||r.lv||r.n||r.l||(r.ph||[]).length));
+const finds=x=>Object.entries(rec).filter(([k,r])=>k[0]==='x'&&(!x||r.x===x)).sort((a,b)=>a[1].t0-b[1].t0);
+const exDone=e=>{const r=R('b:'+e.id);return !!(r.n&&r.l)&&(byEx[e.id]||[]).every(i=>has(rec['i:'+i.id]))};
+const need=e=>e.l>0||!!byEx[e.id];
+
+/* 照片 */
+let dbp;const db=()=>dbp??=new Promise((ok,no)=>{const q=indexedDB.open('tf27-photos',1);q.onupgradeneeded=()=>q.result.createObjectStore('p');q.onsuccess=()=>ok(q.result);q.onerror=()=>{dbp=null;no(q.error)}});
+const tx=async(m,f)=>{const d=await db();return new Promise((ok,no)=>{const t=d.transaction('p',m),q=f(t.objectStore('p'));t.oncomplete=()=>ok(q&&q.result);t.onerror=t.onabort=()=>no(t.error)})};
+const getP=id=>tx('readonly',s=>s.get(id)),setP=(id,v)=>tx('readwrite',s=>s.put(v,id)),delP=id=>tx('readwrite',s=>s.delete(id));
+async function shrink(src,max,q){const im=new Image,u=typeof src==='string'?src:URL.createObjectURL(src);try{im.src=u;await im.decode();const k=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0,c.width,c.height);return c.toDataURL('image/jpeg',q)}finally{if(typeof src!=='string')URL.revokeObjectURL(u)}}
+async function addPhotos(key,files){let n=0;for(const f of files){const id='p'+uid();try{await setP(id,await shrink(f,1600,.82));if(!put(key,{ph:[...(R(key).ph||[]),id]})){await delP(id);break}n++}catch(e){toast('有一張照片讀不進來，請換一張或用 JPG')}}if(n){toast(`存了 ${n} 張照片`);navigator.storage?.persist?.()}return n}
+const fillImgs=root=>$$('img[data-p]',root).forEach(async i=>{const v=await getP(i.dataset.p).catch(()=>null);if(v)i.src=v;else i.alt='照片不在這支手機裡'});
+
+/* 示意圖：依品類畫的通用外形，不是實物 */
+const TEE='M30 22 42 16q8 7 16 0l12 6 14 14-11 11-5-4v41H32V43l-5 4-11-11z',SLV='M31 22 42 16q8 7 16 0l11 6q9 4 11 18l5 36-10 2-7-30v36H32V48l-7 30-10-2 5-36q2-14 11-18z';
+const eye=(x,y,r=4)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${r*.5}" fill="#111"/>`;
+const hk=(x,y)=>`<path d="M${x} ${y}v9q0 6-5 6t-5-6" fill="none" stroke="#777" stroke-width="2"/><path d="M${x} ${y+9}q0 6 5 6t5-6" fill="none" stroke="#777" stroke-width="2"/>`;
+const strands=(x,y,c,n=8,len=34,d=1)=>Array.from({length:n},(_,i)=>`<path d="M${x} ${y}q${d*len*.5} ${(i-n/2)*3} ${d*len} ${(i-n/2+.5)*6}" fill="none" stroke="${c}" stroke-width="2.4"/>`).join('');
+const ART={
+tee:(a,b)=>`<path d="${TEE}" fill="${a}" stroke="#0004"/><path d="M41 38h18" stroke="${b}" stroke-width="5"/>`,
+ls:(a,b)=>`<path d="${SLV}" fill="${a}" stroke="#0004"/><path d="M41 38h18" stroke="${b}" stroke-width="5"/>`,
+hood:(a,b)=>`<path d="${SLV}" fill="${a}" stroke="#0004"/><path d="M36 22q14-18 28 0-6 12-14 12T36 22z" fill="${a}" stroke="#0006"/><path d="M41 42h18" stroke="${b}" stroke-width="5"/><path d="M39 78l5-14h12l5 14z" fill="none" stroke="#0005" stroke-width="2"/>`,
+cap:(a,b)=>`<path d="M20 58q0-32 32-32t32 32z" fill="${a}" stroke="#0004"/><path d="M20 58h34q6 10-12 12-28 2-36-4 4-8 14-8z" fill="${a}" stroke="#0006"/><path d="M34 46h22" stroke="${b}" stroke-width="6"/>`,
+towel:(a,b)=>`<circle cx="50" cy="16" r="7" fill="none" stroke="#888" stroke-width="3"/><path d="M32 24h36v60H32z" fill="${a}"/><path d="M40 72h20" stroke="${b}" stroke-width="5"/>`,
+mat:(a,b)=>`<path d="M12 40 60 24l28 28-48 20z" fill="${a}"/><path d="M42 50l18-6" stroke="${b}" stroke-width="6"/>`,
+ruler:(a,b)=>`<circle cx="24" cy="50" r="14" fill="${a}" stroke="${b}" stroke-width="3"/><path d="M24 36h66v18H38z" fill="${a}" stroke="#0005"/>${[46,56,66,76,86].map(x=>`<path d="M${x} 36v8" stroke="${b}" stroke-width="2"/>`).join('')}`,
+bag:(a,b)=>`<path d="M36 34q0-20 14-20t14 20" fill="none" stroke="${a}" stroke-width="5"/><path d="M24 32h52l4 54H20z" fill="${a}" stroke="#0004"/><path d="M36 56h28" stroke="${b}" stroke-width="6"/>`,
+sticker:(a,b)=>`<rect x="16" y="22" width="40" height="40" rx="6" fill="${a}" stroke="#fff" stroke-width="4" transform="rotate(-9 36 42)"/><circle cx="62" cy="62" r="21" fill="${b}" stroke="${a}" stroke-width="5"/>`,
+minnow:(a,b)=>`<path d="M10 50Q30 32 62 40t28 10Q78 60 56 62T10 50z" fill="${a}" stroke="#0005"/><path d="M12 51q26 13 46 10t30-10z" fill="${b}"/>${eye(22,48)}<path d="M12 54l-7 12 10-6z" fill="#cde" stroke="#0004"/>${hk(38,62)}${hk(72,59)}`,
+crank:(a,b)=>`<path d="M18 50q4-24 34-24 26 0 34 24-8 22-34 22-30 0-34-22z" fill="${a}" stroke="#0005"/><path d="M20 55q30 14 64 0-10 17-32 17-26 0-32-17z" fill="${b}"/>${eye(32,46,5)}<path d="M20 58 6 76l18-9z" fill="#cde" stroke="#0004"/>${hk(48,72)}${hk(84,56)}`,
+popper:(a,b)=>`<path d="M12 36q8 14 0 28 40 10 76-14Q52 26 12 36z" fill="${a}" stroke="#0005"/><ellipse cx="13" cy="50" rx="5" ry="14" fill="${b}"/>${eye(28,46)}${hk(46,64)}${hk(84,53)}`,
+swim:(a,b)=>`<path d="M8 50q12-20 42-18l4 34Q20 68 8 50z" fill="${a}" stroke="#0005"/><path d="M58 34q16 2 24 14l10-8v22l-10-8q-8 10-22 12z" fill="${a}" stroke="#0005"/><path d="M14 54q18 11 38 10" stroke="${b}" stroke-width="5" fill="none"/>${eye(20,46)}${hk(36,66)}`,
+jig:(a,b)=>`<g transform="rotate(-18 50 50)"><path d="M12 50q30-17 76 0-46 17-76 0z" fill="${a}" stroke="#0005"/><path d="M34 41l8 18M50 39l8 21M66 42l6 14" stroke="${b}" stroke-width="5"/>${eye(22,50,3.5)}<circle cx="8" cy="50" r="4" fill="none" stroke="#888" stroke-width="2"/><circle cx="92" cy="50" r="4" fill="none" stroke="#888" stroke-width="2"/></g>`,
+egi:(a,b)=>`<path d="M12 42q22-14 44 2t30 18q-20 6-36-2T12 42z" fill="${a}" stroke="#0005"/><path d="M26 41l-4 12M38 41l-3 16M50 45l-3 14" stroke="${b}" stroke-width="3"/>${eye(20,42,3.5)}<path d="M22 54l10 3-3 12-10-3z" fill="#889"/><path d="M86 62l8-8M86 62l10 1M86 62l4 11M86 62l-6 9" stroke="#777" stroke-width="2.5"/>`,
+worm:(a,b)=>`<path d="M10 44q24-10 48 2l-2 14Q28 66 10 56z" fill="${a}" stroke="#0005"/>${[20,29,38,47].map(x=>`<path d="M${x} 43v16" stroke="${b}" stroke-width="2"/>`).join('')}${strands(56,53,a,7)}`,
+skirt:(a,b)=>`<circle cx="18" cy="50" r="7" fill="${a}"/>${strands(20,50,a,7,50)}<path d="M20 50q26-26 42-10t28-8M20 50q26 26 42 10t28 8" fill="none" stroke="${b}" stroke-width="5"/>`,
+rjig:(a,b)=>`${strands(34,50,b,12,50)}${strands(34,50,a,8,44)}<circle cx="26" cy="50" r="13" fill="${a}" stroke="#0008"/><path d="M22 38v-8" stroke="#888" stroke-width="3"/>`,
+bladed:(a,b)=>`${strands(44,54,a,11,46)}<circle cx="38" cy="54" r="10" fill="${a}" stroke="#0005"/><path d="M34 48 12 26l-4 20 12 12z" fill="${b}" stroke="#0006"/><path d="M42 46l14-20" stroke="#666" stroke-width="2"/>`,
+vib:(a,b)=>`<path d="M12 60Q26 26 60 30q18 4 26 20-26 6-44 18-20 6-30-8z" fill="${a}" stroke="#0005"/><path d="M12 60q10 14 30 8l4-8z" fill="${b}"/>${eye(26,52)}${hk(38,69)}${hk(86,51)}`,
+spoon:(a,b)=>`<g transform="rotate(-20 50 50)"><path d="M14 50q14-20 44-16 18 4 18 16t-18 16q-30 4-44-16z" fill="${a}" stroke="#0005"/><path d="M26 48q16-9 34-5" stroke="${b}" stroke-width="4" fill="none"/><path d="M78 50h12q4 12-6 14" fill="none" stroke="#666" stroke-width="2.5"/></g>`,
+tairaba:(a,b)=>`${strands(44,56,b,9,46)}<circle cx="32" cy="46" r="20" fill="${a}" stroke="#0005"/>${eye(30,44,6)}<path d="M32 26v-8" stroke="#888" stroke-width="3"/>`,
+sinker:(a,b)=>`<path d="M36 18v10" stroke="#888" stroke-width="3"/><path d="M36 28q16 26 16 38a16 16 0 0 1-32 0q0-12 16-38z" fill="${a}" stroke="#0005"/><path d="M20 66a16 16 0 0 0 32 0z" fill="${b}"/><ellipse cx="72" cy="58" rx="12" ry="9" fill="${a}" stroke="#0005"/>`,
+jighead:(a,b)=>`<path d="M10 54l30-18 12 4v26l-20 2z" fill="${a}" stroke="#0005"/>${eye(28,50)}<path d="M52 54h22q14 0 14 12t-14 12-10-10" fill="none" stroke="${b}" stroke-width="4"/><path d="M38 36v-8" stroke="#888" stroke-width="3"/>`,
+hook:(a,b)=>`<path d="M30 16v38q0 18 16 18t16-18v-6l-6 8" fill="none" stroke="${a}" stroke-width="5"/><circle cx="30" cy="14" r="5" fill="none" stroke="${a}" stroke-width="3"/><path d="M26 26h8" stroke="${b}" stroke-width="8"/>`,
+rod:(a,b)=>`<path d="M14 86 88 12" stroke="${a}" stroke-width="3"/><path d="M12 88l26-26" stroke="${a}" stroke-width="8" stroke-linecap="round"/><path d="M34 66l6-6" stroke="${b}" stroke-width="8"/>${[[52,48],[64,36],[75,25],[84,16]].map(([x,y])=>`<circle cx="${x+3}" cy="${y+4}" r="3" fill="none" stroke="${b}" stroke-width="2"/>`).join('')}`,
+reel:(a,b)=>`<circle cx="44" cy="48" r="27" fill="${a}" stroke="#0008"/><circle cx="44" cy="48" r="15" fill="none" stroke="${b}" stroke-width="4"/><circle cx="44" cy="48" r="4" fill="${b}"/><path d="M44 48 76 62M44 48 34 84" stroke="${b}" stroke-width="5"/><rect x="70" y="54" width="18" height="14" rx="6" fill="#6b4226"/><rect x="24" y="78" width="18" height="12" rx="6" fill="#6b4226"/>`,
+spin:(a,b)=>`<path d="M50 12v16M36 12h28" stroke="${a}" stroke-width="6"/><circle cx="50" cy="46" r="17" fill="${a}" stroke="#0006"/><rect x="14" y="36" width="24" height="24" rx="5" fill="${b}" stroke="#0006"/><path d="M12 32q-6 16 2 34" stroke="${a}" stroke-width="5" fill="none"/><path d="M62 54l18 16" stroke="${b}" stroke-width="5"/><circle cx="82" cy="74" r="8" fill="${a}"/>`,
+elec:(a,b)=>`<rect x="26" y="12" width="48" height="76" rx="8" fill="${a}"/><rect x="32" y="20" width="36" height="42" fill="${b}"/><path d="M34 52q8-14 14-4t18-10" stroke="#fff" stroke-width="3" fill="none"/><circle cx="50" cy="75" r="6" fill="#999"/>`,
+vest:(a,b)=>`<path d="M30 12h12l8 16 8-16h12l6 72H24z" fill="${a}" stroke="#0006"/><path d="M28 48h18v22H27zM54 48h18l1 22H54z" fill="#fff2" stroke="#fff6"/><path d="M50 28v56" stroke="#999" stroke-width="2"/><path d="M34 34h10" stroke="${b}" stroke-width="5"/>`,
+glasses:(a,b)=>`<path d="M8 42q8-8 38-4 2 26-18 26Q12 64 8 42zM92 42q-8-8-38-4-2 26 18 26 16 0 20-22z" fill="${b}" stroke="${a}" stroke-width="5"/>`,
+case:(a,b)=>`<rect x="12" y="26" width="76" height="50" rx="6" fill="${a}" stroke="#0006" stroke-width="2"/><path d="M26 52q16-14 34-2l12-8v18l-12-8q-18 12-34 0z" fill="none" stroke="${b}" stroke-width="3"/>`,
+bottle:(a,b)=>`<rect x="38" y="10" width="24" height="14" rx="4" fill="#222"/><path d="M32 30q0-6 8-6h20q8 0 8 6v56H32z" fill="${a}" stroke="#0005"/><path d="M42 56h16" stroke="${b}" stroke-width="6"/>`,
+can:(a,b)=>`<rect x="28" y="16" width="44" height="70" rx="6" fill="${a}" stroke="#0006" stroke-width="2"/><path d="M34 34h32v18H34z" fill="${b}"/><ellipse cx="42" cy="70" rx="7" ry="5" fill="#b9793a"/><ellipse cx="58" cy="68" rx="7" ry="5" fill="#d59a55"/>`,
+book:(a,b)=>`<path d="M24 14h52v72H24z" fill="${a}" stroke="#0006"/><path d="M34 32h32" stroke="${b}" stroke-width="8"/><path d="M34 48h22" stroke="#fffa" stroke-width="3"/>`,
+belt:(a,b)=>`<path d="M6 44h88v12H6z" fill="#444"/><path d="M28 30h44l-6 42H34z" fill="${a}" stroke="#0006"/><circle cx="50" cy="52" r="8" fill="${b}"/>`,
+glove:(a,b)=>`<path d="M34 86V54L22 42q0-8 8-6l8 8V20q6-6 10 0v18-22q6-6 10 0v22-18q6-5 9 0v44q0 22-6 22z" fill="${a}" stroke="#0006"/><path d="M38 74h26" stroke="${b}" stroke-width="6"/>`,
+tool:(a,b)=>`<path d="M44 12q-12 14 2 36l-18 38M56 12q12 14-2 36l18 38" fill="none" stroke="${a}" stroke-width="9" stroke-linecap="round"/><circle cx="50" cy="48" r="7" fill="${b}"/>`,
+food:(a,b)=>`<rect x="24" y="24" width="52" height="52" rx="8" fill="${a}"/><path d="M50 24v52M24 50h52" stroke="#fff5" stroke-width="3"/><circle cx="50" cy="50" r="10" fill="${b}"/>`,
+misc:(a,b)=>`<path d="M50 14 84 32v36L50 86 16 68V32z" fill="${a}" stroke="#0006"/><path d="M16 32l34 18 34-18M50 50v36" stroke="${b}" stroke-width="4" fill="none"/>`};
+const art=(i,all)=>(all?i.c:i.c.slice(0,1)).map(([a,b])=>`<svg viewBox="0 0 100 100" aria-hidden="true">${i.s==='q'&&a==='#2b2b2b'?ART[i.t]('#2b2b2b','#2b2b2b')+'<text x="50" y="30" font-size="26" font-weight="800" text-anchor="middle" fill="#c22a14">?</text>':(ART[i.t]||ART.misc)(a,b)}</svg>`).join('');
+
+/* 日文卡 */
+const TALK=[['先開口',[
+['すみません。日本語が話せません。\nこの画面で質問させてください。','不好意思，我不會說日文，請讓我用這個畫面發問。'],
+['台湾の会社から来ました。\n商品の情報を集めています。','我們是台灣的公司，來收集商品資訊。'],
+['写真を撮ってもいいですか？','可以拍照嗎？'],
+['会社の報告書に写真を使ってもいいですか？\n（社内だけで使います）','照片可以放進公司報告嗎？（只在公司內部使用）'],
+['紙に書いてもらえますか？','可以請你寫在紙上嗎？'],
+['ありがとうございました！','謝謝！']]],
+['問新品',[
+['新製品はどれですか？\n指でさしてください。','哪一個是新品？請用手指給我看。'],
+['ここで初めて発表する商品はありますか？','有沒有在這裡第一次發表的商品？'],
+['発売日はいつですか？','什麼時候上市？'],
+['価格はいくらですか？\n（税込・税別どちらですか？）','價格多少？（含稅還是未稅？）'],
+['前のモデルと何が違いますか？','和上一代哪裡不一樣？'],
+['手に取ってもいいですか？','可以拿起來看嗎？'],
+['カタログや資料はありますか？','有型錄或資料嗎？']]],
+['問限定品',[
+['釣りフェス限定の商品はありますか？','有釣展限定的商品嗎？'],
+['限定品はどれですか？\n指でさしてください。','限定品是哪一個？請用手指給我看。'],
+['まだ在庫はありますか？','還有庫存嗎？'],
+['明日も販売しますか？','明天也會賣嗎？'],
+['一人何個まで買えますか？','每人最多買幾個？'],
+['整理券は必要ですか？\nどこでもらえますか？','需要號碼牌嗎？在哪裡領？'],
+['これをください。','我要買這個。'],
+['クレジットカードは使えますか？','可以刷卡嗎？'],
+['免税はできますか？','可以免稅嗎？'],
+['領収書をください。','請給我收據。']]],
+['公司洽詢',[
+['名刺をいただけますか？','可以給我一張名片嗎？'],
+['海外営業の担当者はいますか？','有負責海外業務的人嗎？'],
+['台湾で販売できますか？','可以在台灣販售嗎？'],
+['後でメールで連絡してもいいですか？','之後可以用電子郵件聯絡嗎？'],
+['卸価格や最低注文数について、\n誰に聞けばいいですか？','批發價和最低訂購量要問誰？']]],
+['找路',[
+['このブースはどこですか？\n地図でさしてください。','這個攤位在哪裡？請在地圖上指給我看。'],
+['限定品特設販売コーナーはどこですか？','限定品特設販售區在哪裡？'],
+['トイレはどこですか？','洗手間在哪裡？'],
+['再入場できますか？','可以再入場嗎？']]]];
+const ANS=[['はい・あります','是／有'],['いいえ・ありません','不是／沒有'],['売り切れました','賣完了'],['近日発売です','快上市了'],['まだ決まっていません','還沒決定'],['写真はOKです','可以拍照'],['写真はNGです','不可以拍照'],['少し待ってください','請稍等']];
+let lastFocus;
+function show(ja,zh){lastFocus=document.activeElement;const s=$('#show'),sp='speechSynthesis'in window;
+ s.innerHTML=`<div class="row" style="justify-content:space-between"><button data-x>關閉</button>${sp?'<button data-say>播放日文</button>':''}</div><div class="ja" lang="ja">${esc(ja)}</div><p class="zh">${esc(zh)}</p><div><p class="zh" lang="ja">↓ お答えをタッチしてください（請店員點這裡回答）</p><p class="got" aria-live="polite"></p><div class="ans">${ANS.map((a,i)=>`<button lang="ja" data-a="${i}" aria-pressed="false">${a[0]}</button>`).join('')}</div></div>`;
+ s.classList.add('on');document.body.style.overflow='hidden';$('[data-x]',s).focus();
+ s.onclick=e=>{const b=e.target.closest('button');if(!b)return;if('x'in b.dataset)hide();else if('say'in b.dataset){const u=new SpeechSynthesisUtterance(ja.replace(/\n/g,' '));u.lang='ja-JP';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}else{$$('[data-a]',s).forEach(x=>x.setAttribute('aria-pressed',x===b));$('.got',s).textContent='店員回答：'+ANS[b.dataset.a][1]}}}
+function hide(){$('#show').classList.remove('on');document.body.style.overflow='';lastFocus?.focus?.()}
+
+/* 時程 */
+const V={D:'DAIWA 舞台 C-505',S:'SHIMANO 舞台 A-501',P:'PR 舞台',G:'釣りの学校',C:'拋投區'};
+const EV=`22 1100 30 D Opening Presentation|22 1200 30 D ダイワセーフティー|22 1300 30 D Opening Presentation|22 1400 30 D ダイワセーフティー|22 1500 30 D Opening Presentation
+22 1300 40 S 黒田健史|22 1400 40 S イカ先生 富所潤|22 1500 40 S INFINITY CONNECT　秦拓馬・加藤誠司|22 1600 40 S !METANIUM　伊藤巧・黒田健史・水野浩聡
+22 1330 0 P G-nius project（A-302）|22 1430 0 P クレイジーオーシャン（B-362）|22 1530 0 P MUKAI（A-206）|22 1410 0 G シマノ 海釣り|22 1500 0 G AED 講習|22 1530 60 G サンライン FG ノット
+22 1230 0 C 村田基|22 1500 0 C SABALO|22 1100 0 C 毛鉤拋投體驗|22 1400 0 C 毛鉤拋投體驗|22 1600 0 C 毛鉤拋投體驗
+23 1000 30 D HEARTLAND 30th　村上晴彦|23 1100 30 D !シーバスにおけるEXIST　大野ゆうき|23 1200 30 D !EXIST　青木大介・和田浩輝・大野ゆうき・山田ヒロヒト|23 1300 30 D !2027 新たなるフラッグシップの全貌　山田ヒロヒト・野村珠弥|23 1400 30 D !2027 テンヤタチウオ&トラフグ|23 1500 30 D !STEEZ と ZILLION　並木敏成・奥村和正
+23 1000 40 S 湯川マサタカ|23 1100 40 S 堀田光哉|23 1200 40 S !探見丸 BT/NB|23 1300 40 S 平和卓也|23 1400 40 S !ROD SELECTION（JACKALL Poison Glorious 新款發表）|23 1500 40 S 鈴木斉
+23 1030 0 P Sedition Rod Krazy（A-308）|23 1130 0 P スカイグレイ（B-360）|23 1230 0 P トラウトパビリオン（A-201）|23 1330 0 P 神津島（B-220）|23 1430 0 P !7th Role 路亞振動系統（B-323）|23 1530 0 P ブロックチェーンルアーズ（A-313）
+23 1110 0 G マルキユー|23 1210 0 G マルキユー|23 1300 0 G トーキョーマハゼ|23 1350 0 G つりジェンヌ|23 1440 0 G ハヤブサ　川村光大郎|23 1530 0 G バリバス
+23 1300 0 C ジャッカル|23 1400 0 C ティムコ|23 1600 0 C 村田基
+24 1000 30 D HEARTLAND 30th　村上晴彦|24 1100 30 D !シーバスにおけるEXIST　大野ゆうき|24 1200 30 D !EXIST　青木大介・和田浩輝・大野ゆうき・山田ヒロヒト|24 1300 30 D !2027 新たなるフラッグシップの全貌　山田ヒロヒト・野村珠弥|24 1400 30 D !2027 テンヤタチウオ&トラフグ|24 1500 30 D !STEEZ と ZILLION　並木敏成・奥村和正
+24 1000 40 S 東京湾インショア|24 1100 40 S 佐藤文紀|24 1200 40 S テンヤタチウオ|24 1300 40 S 秦拓馬・奥田学|24 1400 40 S オフショアキャスティング|24 1500 40 S 村田基
+24 1030 0 P G-nius project（A-302）|24 1130 0 P SHIMANO（A-211）|24 1230 0 P ブロックチェーンルアーズ（A-313）|24 1330 0 P トラウトパビリオン（A-201）|24 1430 0 P MUKAI（A-206）|24 1520 60 P クロマグロ
+24 1000 0 G ハヤブサ サビキ|24 1100 0 G ブルーブルー　村岡昌憲|24 1150 0 G ヤマリア|24 1240 0 G ジャッカル|24 1330 0 G シマノ　堀田光哉|24 1420 0 G 海上保安庁|24 1450 0 G ダイワ アユイング|24 1540 0 G クレハ
+24 1300 0 C 青木大介|24 1400 0 C 里見栄正|24 1600 0 C 村田基`.split(/[|\n]/).map(l=>{const[d,t,m,v,...r]=l.split(' ');let x=r.join(' '),hot=x[0]==='!';if(hot)x=x.slice(1);return{id:d+t+v,d,t:t.slice(0,2)+':'+t.slice(2),m:+t.slice(0,2)*60+ +t.slice(2),len:+m||30,v,x,hot}}).sort((a,b)=>a.d-b.d||a.m-b.m);
+const jst=()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));const ymd=`${p.year}-${p.month}-${p.day}`;return{ymd,d:/^2027-01-2[234]$/.test(ymd)?p.day:'',m:+p.hour*60+ +p.minute}};
+const evRow=(e,n)=>{const past=n.d&&(e.d<n.d||(e.d===n.d&&e.m+e.len<n.m)),now=e.d===n.d&&n.m>=e.m&&n.m<=e.m+e.len;return`<div class="ev${past?' past':''}${now?' now':''}"><time>${e.t}</time><div><span lang="ja">${esc(e.x)}</span>${e.hot?' <span class="tag t-N">新品相關</span>':''}<div class="small soft">${V[e.v]}${now?'・進行中':''}</div></div><button class="star" data-star="${e.id}" aria-pressed="${!!star[e.id]}" aria-label="${star[e.id]?'取消':'加入'}想看 ${e.t}">${star[e.id]?'★':'☆'}</button></div>`};
+
+/* 共用片段 */
+const recTag=(r,k)=>{if(!has(r))return'';const s=IS.find(x=>x[0]===r.st);return`<span class="tag t-ok">${s?s[1]:'有紀錄'}</span>${(r.ph||[]).length?` <span class="small soft">照片 ${r.ph.length}</span>`:''}`};
+const itRow=i=>{const r=R('i:'+i.id),p=(r.ph||[])[0];return`<a class="it" href="#item/${i.id}"><div class="pic">${p?`<img data-p="${p}" alt="你拍的照片">`:art(i)}</div><div><div class="row" style="gap:.35rem"><span class="tag t-${i.k}">${KIND[i.k]}</span>${i.s!=='o'?`<span class="tag t-warn">${i.s==='q'?'必問':'線索'}</span>`:''}${recTag(r)}</div><b>${esc(i.zh)}</b><div class="small soft" lang="ja">${esc(i.ja)}</div><div class="small">${esc(i.pr)}</div></div></a>`};
+const findRow=([k,r])=>{const p=(r.ph||[])[0];return`<a class="it" href="#find/${k.slice(2)}"><div class="pic">${p?`<img data-p="${p}" alt="你拍的照片">`:'<span class="soft small">無照片</span>'}</div><div><div class="row" style="gap:.35rem"><span class="tag t-${r.k}">${KIND[r.k]}</span><span class="tag t-ok">現場發現</span></div><b>${esc(r.name||'還沒填品名')}</b><div class="small">${esc([r.price,r.date].filter(Boolean).join('・'))}</div></div></a>`};
+const chips=(arr,cur,attr)=>`<div class="chips">${arr.map(([v,t])=>`<button class="chip" data-${attr}="${esc(v)}" aria-pressed="${v===cur}">${t}</button>`).join('')}</div>`;
+const seg=(arr,cur,attr)=>`<div class="seg">${arr.map(([v,t])=>`<button data-${attr}="${v}" aria-pressed="${v===cur}">${t}</button>`).join('')}</div>`;
+const photos=(key)=>`<div class="ph">${(R(key).ph||[]).map((p,i)=>`<figure><img data-p="${p}" data-zoom alt="第 ${i+1} 張照片"><button class="btn" data-delp="${p}">移除</button></figure>`).join('')}</div><div class="row"><label class="btn main">拍照<input type="file" accept="image/*" capture="environment" data-ph="${key}"></label><label class="btn">從相簿選<input type="file" accept="image/*" multiple data-ph="${key}"></label></div>`;
+const LV=[['3','高'],['2','中'],['1','低']];
+const form=(key,isFind)=>{const r=R(key);return`<section class="card" data-key="${key}"><h2>現場紀錄</h2>${isFind?`<label class="f">品名（可照抄包裝，或先寫代號）<input data-f="name" value="${esc(r.name)}"></label>`:''}<div><p class="small soft">狀態</p>${seg(IS,r.st,'st')}</div><div><p class="small soft">照片：正面、包裝背面、價格牌、說明牌各一張</p></div>${photos(key)}<label class="f">現場價格<input data-f="price" value="${esc(r.price)}" placeholder="例：2,500 円 含稅"></label><label class="f">上市日／販售日<input data-f="date" value="${esc(r.date)}" placeholder="例：2027 年 4 月"></label><label class="f">規格（尺寸、重量、顏色、數量）<textarea data-f="spec">${esc(r.spec)}</textarea></label><label class="f">感想與觀察<textarea data-f="note" placeholder="和自家產品比、材質手感、攤位反應……">${esc(r.note)}</textarea></label><div><p class="small soft">公司關注度</p>${seg(LV,r.lv,'lv')}</div><p class="small soft" data-saved>${r.ts?'已存在這支手機'+(r.by?`・${esc(r.by)}`:''):'輸入後自動儲存'}</p></section>`};
+
+/* 頁面 */
+const G=[['#home','總覽','<path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/>'],['#items','新品限定','<path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.8 6.6 19.6l1.1-6L3.2 9.4l6.1-.8z"/>'],['#booths','攤位','<path d="M3 10l2-6h14l2 6M5 10v10h14V10M3 10h18M9 20v-6h6v6"/>'],['#talk','日文','<path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/>'],['#log','紀錄','<path d="M4 7h4l1.5-2h5L16 7h4v12H4zM12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>']];
+const L={tick:'https://www.tsurifest.com/ticket/',map:'https://www.tsurifest.com/files/tsurifest2027-map.pdf',sch:'https://www.tsurifest.com/files/tsurifest2027-eventschedule.pdf',std:'https://www.tsurifest.com/files/tsurifest2027-stadium-map.pdf',list:'https://www.tsurifest.com/exhibitors_list/',site:'https://www.tsurifest.com/',acc:'https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%82%B7%E3%83%95%E3%82%A3%E3%82%B3%E6%A8%AA%E6%B5%9C+%E5%B1%95%E7%A4%BA%E3%83%9B%E3%83%BC%E3%83%AB'};
+const out=(u,t,c='')=>`<a class="btn ${c}" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+const bar=(t,a,b,h)=>`<a href="${h}" style="color:inherit;text-decoration:none"><div class="row" style="justify-content:space-between"><span>${t}</span><b>${a}／${b}</b></div><div class="bar"><i style="width:${b?a/b*100:0}%"></i></div></a>`;
+const fx=(b,name)=>{const e=EX.find(e=>e.b.includes(b)&&(!name||e.n.includes(name)));return e?'#ex/'+e.id:'#booths'};
+const P={
+home(){const n=jst(),lim=EX.filter(need),d1=lim.filter(exDone).length,d2=IT.filter(i=>has(rec['i:'+i.id])).length,d3=EX.filter(exDone).length;
+ const up=n.d?EV.filter(e=>e.d===n.d&&e.m+e.len>=n.m).slice(0,3):[],days=Math.ceil((Date.parse('2027-01-22T09:00+09:00')-Date.now())/864e5);
+ return['釣りフェス 2027 參訪攻略',`<section class="card"><h1>${n.d?`今天 1/${n.d}，會場到 17:00`:days>0?`還有 ${days} 天開展`:'展覽已結束，把紀錄匯出吧'}</h1><p>2027/1/22（五）－24（日）　パシフィコ横浜 展示ホール</p><p class="small soft">1/22 上午 9:00–12:00 只開放金票、媒體、釣具業者，一般票 12:00 起。1/23、24 是 9:00–17:00。釣具業者的入場方式請先向主辦單位確認。</p><div class="row"><a class="btn main" href="#sched">舞台時程</a><a class="btn" href="#map">地圖與連結</a></div></section>
+ ${up.length?`<section class="card"><h2>接下來的舞台</h2><div>${up.map(e=>evRow(e,n)).join('')}</div></section>`:''}
+ <section class="card"><h2>進度</h2>${bar('已查到的品項，記錄了',d2,IT.length,'#items')}${bar('有新品或限定品的攤位，問完了',d1,lim.length,'#booths')}${bar('全部參展商，問完了',d3,EX.length,'#booths')}<button class="btn main wide" data-miss>看還沒問完的攤位</button></section>
+ <section class="card"><h2>先搶這些</h2><p class="small soft">數量有限或有時間限制，照這個順序跑。</p><ol class="go">${[
+ ['D-264',fx('D-264'),'Avail 2027 限定捲線器','9:00 起在攤位發號碼牌，每天 7 台。要先加入會員，只收本人信用卡'],
+ ['G-03',fx('G-03'),'DAIWA 限定品','有 38 個編號的訂購單，限購。5 款路亞還沒公布，一定要拍'],
+ ['G-05',fx('G-05'),'SHIMANO 限定服飾','每天限量，NEW ERA 帽每人 1 頂'],
+ ['B-315',fx('B-315'),'RBB×DRT 風神雷神路亞','兩款各 50 組，分三天賣'],
+ ['B-317',fx('B-317'),'HIGH RAD 首款路亞先行販售','會場先賣，數量沒公布'],
+ ['B-366',fx('B-366'),'KOHINATA 帽子現場刺繡','每天限量'],
+ ['A-501','#sched','1/23 14:00 SHIMANO 舞台','JACKALL Poison Glorious 新款在這裡發表']].map(([b,h,t,s])=>`<li><a href="${h}"><span class="plate">${b}</span><span><b>${t}</b><br><span class="small soft">${s}</span></span></a></li>`).join('')}</ol></section>
+ <section class="card"><h2>一點就開</h2><div class="tiles"><a class="btn" href="#talk">日文溝通卡</a><a class="btn" href="#booths/G">特設販售區</a>${out(L.map,'官方會場地圖')}${out(L.tick,'買票')}<a class="btn" href="#info">付款與會場規則</a><a class="btn" href="#log">匯出報告</a></div></section>`]},
+items(){const f=flt,q=f.q.toLowerCase();const l=IT.filter(i=>(!f.k||i.k===f.k)&&(!f.h||i.b[0]===f.h)&&(!f.s||(f.s==='todo'?!has(rec['i:'+i.id]):f.s==='done'?has(rec['i:'+i.id]):i.s!=='o'))&&(!q||(i.b+i.b.replace('-','')+i.ja+i.zh+i.look+EXM[i.x].n+EXM[i.x].e).toLowerCase().includes(q)));
+ const g={};l.forEach(i=>(g[i.b+'|'+i.x]??=[]).push(i));
+ return['新品與限定品',`<input class="search" type="search" data-q="q" value="${esc(f.q)}" placeholder="搜尋攤位、廠商、品名" aria-label="搜尋品項">${chips([['','全部'],['N','新品'],['L','限定'],['F','免費拿']],f.k,'k')}${chips([['','所有區'],['A','A 區'],['B','B 區'],['C','C 區'],['D','D 區'],['G','特設區 G']],f.h,'h')}${chips([['','所有狀態'],['todo','還沒記錄'],['done','已記錄'],['ask','資訊不足要問']],f.s,'s')}<p class="small soft">共 ${l.length} 項。小圖是依品類畫的示意，不是實物；拍照後會換成你的照片。</p>${Object.entries(g).sort((a,b)=>cmp(a[0],b[0])).map(([k,v])=>`<section class="card group" style="gap:0"><a class="gh" href="#ex/${v[0].x}"><span class="plate">${v[0].b}</span><b>${esc(EXM[v[0].x].n)}</b><span class="small soft">${v.length} 項</span></a>${v.map(itRow).join('')}</section>`).join('')||'<section class="card"><p>沒有符合的品項。換個條件，或到「攤位」查廠商。</p></section>'}`]},
+item(id){const i=ITM[id];if(!i)return P.items();const e=EXM[i.x],key='i:'+id;
+ return[KIND[i.k]+'・'+i.b,`<section class="card"><div class="row"><span class="plate big">${i.b}</span><span class="tag t-${i.k}">${KIND[i.k]}</span><span class="tag t-${ST[i.s][1]}">${ST[i.s][0]}</span></div><h1>${esc(i.zh)}</h1><p lang="ja">${esc(i.ja)}</p><div class="pic hero">${art(i,1)}</div><p class="small soft">示意圖，只表示品類和大概配色。實物照片請點下面的官方頁。</p><dl><dt>怎麼認</dt><dd>${esc(i.look)}</dd><dt>價格／規則</dt><dd>${esc(i.pr)}</dd><dt>攤位</dt><dd><a href="#ex/${e.id}">${esc(e.n)}</a></dd></dl><div class="row"><button class="btn main" data-find>給店員看：在哪裡</button><button class="btn" data-ask>問價格和上市日</button>${i.u?out(i.u,'官方照片／來源'):''}</div></section>${form(key)}`]},
+booths(h){if(h){flt.bh=h;flt.bk='';flt.bq=''}const f=flt,q=f.bq.toLowerCase();
+ const l=EX.filter(e=>(!f.bh||e.b.some(b=>b[0]===f.bh))&&(f.bk===''||(f.bk==='lim'?need(e):f.bk==='todo'?need(e)&&!exDone(e):f.bk==='all0'?!exDone(e):f.bk==='new'?(byEx[e.id]||[]).some(i=>i.k==='N'):exDone(e)))&&(!q||(e.b.join(' ')+' '+e.b.join('').replace(/-/g,'')+e.n+e.e+e.f+e.v+e.p).toLowerCase().includes(q)));
+ const g={};l.forEach(e=>{const b=(f.bh&&e.b.find(b=>b[0]===f.bh))||e.b[0];(g[b]??=[]).push(e)});
+ return['攤位',`<input class="search" type="search" data-q="bq" value="${esc(f.bq)}" placeholder="搜尋攤位號碼、廠商、釣種" aria-label="搜尋攤位">${chips([['lim','有新品或限定'],['todo','其中還沒問完'],['new','有新品'],['','全部 303 家'],['all0','全部還沒問完'],['done','問完了']],f.bk,'bk')}${chips([['','所有區'],['A','A'],['B','B'],['C','C'],['D','D'],['G','特設 G'],['M','市集 M']].filter(([v])=>!v||EX.some(e=>e.b.some(b=>b[0]===v))),f.bh,'bh')}<p class="small soft">共 ${l.length} 家，照攤位號碼排。點進去回答「有沒有新品／限定」。</p>${Object.entries(g).sort((a,b)=>cmp(a[0],b[0])).map(([b,v])=>`<section class="card group" style="gap:0"><div class="gh"><span class="plate">${b}</span></div>${v.map(e=>{const n=(byEx[e.id]||[]).length,x=finds(e.id).length;return`<a class="it" style="grid-template-columns:minmax(0,1fr)" href="#ex/${e.id}"><div><b>${esc(e.n)}</b><div class="row" style="gap:.35rem">${exDone(e)?'<span class="tag t-ok">問完了</span>':''}${e.l?'<span class="tag t-L">有限定品</span>':''}${n?`<span class="tag t-N">已查到 ${n} 項</span>`:''}${x?`<span class="tag t-ok">現場發現 ${x}</span>`:''}<span class="small soft">${esc([e.f,e.p||e.v].filter(Boolean).join('・'))}</span></div></div></a>`}).join('')}</section>`).join('')||'<section class="card"><p>沒有符合的攤位。</p></section>'}`]},
+ex(id){const e=EXM[id];if(!e)return P.booths();const its=(byEx[id]||[]).slice().sort((a,b)=>cmp(a.b,b.b)),fs=finds(id),r=R('b:'+id),same=EX.filter(x=>x.id!==id&&x.b.some(b=>e.b.includes(b)));
+ return[e.b.join('・'),`<section class="card"><div class="row">${e.b.map(b=>`<span class="plate big">${b}</span>`).join('')}</div><h1>${esc(e.n)}</h1>${e.e?`<p class="soft">${esc(e.e)}</p>`:''}<dl><dt>展區</dt><dd>${esc(e.z+(e.f?'・'+e.f:''))}</dd><dt>類型</dt><dd>${esc(e.v)}</dd><dt>賣什麼</dt><dd>${esc(e.p||'還不確定，現場看')}</dd><dt>限定品</dt><dd>${LIM[e.l]}</dd></dl>${!its.length?`<p class="small">${e.l?'官方只標示有限定品，沒寫是什麼。':'沒有查到新品或限定品的公告。'}${e.c?'12/30 看過官網首頁，沒有這次展覽的品項資訊。':e.u?'官網還沒查，出發前可以先點開看。':'官方名單沒有附網站。'}</p>`:''}<div class="row"><button class="btn main" data-newlim>給店員看：新品和限定品</button>${e.u?out(e.u,'開官網'):''}</div></section>
+ <section class="card" data-key="b:${id}"><h2>這攤問完了嗎</h2><div><p>有沒有新品？</p>${seg([['y','有'],['s','只拿到線索'],['n','沒有']],r.n,'n')}</div><div><p>有沒有限定品？</p>${seg([['y','有'],['o','賣完了'],['n','沒有']],r.l,'l')}</div><p class="small soft" data-done>${exDone(e)?'這攤問完了。':its.some(i=>!has(rec['i:'+i.id]))?'兩題都回答、下面已知品項都記錄後，才算問完。':'兩題都回答就算問完。'}</p></section>
+ ${its.length?`<section class="card group" style="gap:0"><h2>出發前已查到</h2>${its.map(itRow).join('')}</section>`:''}
+ <section class="card"><h2>現場發現的品項</h2>${fs.length?`<div class="group">${fs.map(findRow).join('')}</div>`:'<p class="soft">還沒有。看到清單上沒有的東西就新增一筆。</p>'}<div class="row"><button class="btn main" data-add="N">＋ 新品</button><button class="btn main" data-add="L">＋ 限定品</button><button class="btn" data-add="X">＋ 其他</button></div></section>
+ <section class="card" data-key="b:${id}"><h2>攤位照片與感想</h2>${photos('b:'+id)}<label class="f">感想、名片、聯絡方式<textarea data-f="note">${esc(r.note)}</textarea></label><p class="small soft" data-saved>${r.ts?'已存在這支手機':'輸入後自動儲存'}</p></section>
+ ${same.length?`<section class="card"><h2>同攤位的其他廠商</h2><div class="row">${same.map(x=>`<a class="btn" href="#ex/${x.id}">${esc(x.n)}</a>`).join('')}</div></section>`:''}`]},
+find(id){const k='x:'+id,r=rec[k];if(!r)return P.log();const e=EXM[r.x];return['現場發現・'+e.b[0],`<section class="card"><div class="row"><span class="plate big">${e.b[0]}</span><a href="#ex/${e.id}">${esc(e.n)}</a></div><div data-key="${k}">${seg([['N','新品'],['L','限定品'],['X','其他']],r.k,'kind')}</div><button class="btn" data-ask>給店員看：問價格和上市日</button></section>${form(k,1)}<button class="btn" data-delx="${k}">刪除這筆</button>`]},
+talk(){return['日文溝通卡',`<p class="small soft">點一句就放大，直接把手機給店員看。店員可以在畫面上點選回答，會翻成中文。</p>${TALK.map(([t,l],a)=>`<section class="card group" style="gap:0"><h2>${t}</h2>${l.map(([j,z],b)=>`<button class="it" style="grid-template-columns:minmax(0,1fr);background:none;border-width:1px 0 0;text-align:left;width:100%" data-talk="${a}.${b}"><span><b>${esc(z)}</b><br><span class="small soft" lang="ja">${esc(j.replace(/\n/g,''))}</span></span></button>`).join('')}</section>`).join('')}`]},
+sched(){const n=jst(),d=flt.day||n.d||'22',o=flt.only;const l=EV.filter(e=>e.d===d&&(!o||(o==='hot'?e.hot:star[e.id])));return['舞台時程',`${chips([['22','1/22 五'],['23','1/23 六'],['24','1/24 日']],d,'day')}${chips([['','全部'],['hot','新品相關'],['star','想看的']],o||'','only')}<section class="card" style="gap:0">${l.map(e=>evRow(e,n)).join('')||'<p>還沒有。點星號就會加進來。</p>'}</section><p class="small soft">EVERGREEN 在 1/23、24 另有鐵板講座（佐藤統洋），時間未公布。釣りの学校約 60 席，不用預約。時程可能變動，出發前再看官方版。</p>${out(L.sch,'官方時程 PDF','wide')}`]},
+map(){const m=(b,t,n)=>`<a href="${fx(b,n)}"><span class="plate">${b}</span>${t}</a>`;return['地圖與連結',`<section class="card"><h2>位置關係示意</h2><p class="small soft">依官方地圖（12/18 版）簡化，不照比例。詳細位置看官方 PDF。</p><p class="small">最裡面一排大廠，由左到右（可左右滑）</p><div class="strip">${m('D-507','VARIVAS')}${m('D-506','富士工業')}${m('C-505','DAIWA','DAIWA')}${m('B-504','EVERGREEN')}${m('B-503','Megabass')}${m('B-502','XBRAID')}${m('A-501','SHIMANO')}</div><div class="map"><a class="hot" href="#booths/G">左邊<br>限定品特設區<br>G-01～G-10</a><a href="#booths">中間<br>一般展位<br>點這裡查攤位</a><div>右邊<br>釣種別スタジアム<br>PR 舞台<br>拋投區</div><div class="door">再入場口</div><div class="door">▲ 正門入口</div><div class="door">再入場口</div></div></section><section class="card"><h2>官方檔案</h2><p class="small soft">會場網路可能很慢，出發前先打開並存到手機。</p><div class="tiles">${out(L.map,'會場地圖 PDF','main')}${out(L.std,'スタジアム地圖 PDF')}${out(L.sch,'時程 PDF')}${out(L.list,'官方參展名單')}${out(L.tick,'票券')}${out(L.acc,'Google 地圖')}</div></section>`]},
+info(){return['規則與設定',`<section class="card"><h2>票價</h2><dl><dt>金票</dt><dd>7,000 円，三天，含 1/22 上午</dd><dt>週五票</dt><dd>預售 1,600 円／當日 1,800 円</dd><dt>單日票</dt><dd>預售 2,000 円／當日 2,200 円</dd><dt>雙人票</dt><dd>預售 3,800 円／當日 4,200 円</dd></dl><p class="small soft">預售到 1/21。離場前蓋章，當天可以再入場。</p>${out(L.tick,'官方票券頁')}</section><section class="card"><h2>特設區付款</h2><p>現金、Visa、Master、JCB、Amex、Diners、Discover、銀聯、QUICPay，以及 PayPay、d払い、au PAY、楽天ペイ、WeChat Pay、Alipay+ 等 QR 支付。</p><p class="small soft">這是特設販售區的說明。一般攤位各自不同，マルキユー的限定小包只收現金，所以要帶現金。</p></section><section class="card"><h2>拍照規則</h2><p>會場可以拍照、錄影，但要遵守每一家自己的規定。不可以商業拍攝、不可以用腳架或長時間佔位拍攝。</p><p>要放進公司報告，建議先給店員看這張卡。</p><button class="btn" data-talk="0.3">問：照片可以放進公司報告嗎</button></section>
+ <section class="card"><h2>設定</h2><label class="f">記錄人姓名（合併紀錄時用來分辨）<input data-cfg="by" value="${esc(cfg.by)}"></label><div><p class="small soft">畫面</p>${seg([['auto','跟手機'],['light','亮'],['dark','暗']],cfg.theme,'theme')}</div><div><p class="small soft">字級</p>${seg([['16','小'],['17','中'],['20','大'],['23','特大']],String(cfg.fs),'fs')}</div></section><section class="card"><h2>加到主畫面</h2><p>iPhone：用 Safari 打開，按分享，選「加入主畫面」。Android：Chrome 選單選「安裝應用程式」。打開過一次後，沒網路也能用。</p></section><section class="card"><h2>這份資料怎麼來的</h2><p>參展名單來自官方網站，品項來自各家官網與釣具媒體，整理日是 2026/12/30。官方說 313 家，名單實際列出 303 家。非官方製作，價格、數量和時程以現場為準。</p><p class="small soft">有限定品標示的 192 家裡，${EX.filter(e=>e.l&&!byEx[e.id]).length} 家沒有查到限定品內容，所以都列成要現場問。</p></section>`]},
+log(){const ks=Object.keys(rec).filter(k=>has(rec[k])||k[0]==='x'),ph=ks.reduce((n,k)=>n+(rec[k].ph||[]).length,0),its=IT.filter(i=>has(rec['i:'+i.id])),bo=EX.filter(e=>has(rec['b:'+e.id])),fs=finds();
+ return['紀錄與匯出',`<section class="card"><h2>匯出</h2><p>${ks.length} 筆紀錄，${ph} 張照片。匯出不會改動或刪除紀錄。</p>${cfg.by?'':'<label class="f">記錄人姓名<input data-cfg="by" placeholder="會寫進報告"></label>'}<button class="btn main wide" data-ex="html">參訪報告（網頁檔，含照片）</button><button class="btn wide" data-ex="zip">整包下載（報告＋表格＋照片原檔）</button><button class="btn wide" data-ex="csv">表格 CSV（Excel 可開）</button><button class="btn wide" data-ex="copy">複製文字紀錄</button><p class="small soft">報告最後會列出還沒得到資訊的品項和攤位。</p></section>
+ <section class="card"><h2>和同事合併</h2><p>紀錄只存在各自的手機。同事匯出「合併檔」傳給你，你在這裡匯入，就會併成一份；兩邊寫得不一樣時都會保留。</p><div class="row"><button class="btn" data-ex="json">匯出合併檔</button><label class="btn">匯入合併檔<input type="file" accept=".json,application/json" data-imp></label></div><p class="small soft">合併檔也是備份。換手機或清除瀏覽器資料前，先匯出一份。</p></section>
+ ${fs.length?`<section class="card group" style="gap:0"><h2>現場發現</h2>${fs.map(findRow).join('')}</section>`:''}${its.length?`<section class="card group" style="gap:0"><h2>已記錄的品項</h2>${its.map(itRow).join('')}</section>`:''}${bo.length?`<section class="card"><h2>問過的攤位</h2><div class="row">${bo.map(e=>`<a class="btn" href="#ex/${e.id}"><span class="plate">${e.b[0]}</span>${esc(e.n)}</a>`).join('')}</div></section>`:''}${ks.length?'':'<section class="card"><p>還沒有紀錄。從「新品限定」或「攤位」點進去，就能拍照和寫感想。</p></section>'}`]}};
+
+/* 匯出 */
+const now=()=>new Date().toLocaleDateString('sv');
+const vname=(r,k)=>k[0]==='i'?(IS.find(x=>x[0]===r.st)||[,has(r)?'有紀錄':'還沒記錄'])[1]:(IS.find(x=>x[0]===r.st)||[,'現場發現'])[1];
+const lvn=r=>(LV.find(x=>x[0]===r.lv)||[,''])[1];
+const rows=()=>[...IT.map(i=>({key:'i:'+i.id,k:i.k,b:i.b,e:EXM[i.x],ja:i.ja,zh:i.zh,off:i.look+'／'+i.pr,u:i.u,r:R('i:'+i.id)})),...finds().map(([k,r])=>({key:k,k:r.k,b:EXM[r.x].b[0],e:EXM[r.x],ja:'',zh:r.name||'（未命名）',off:'',u:'',r}))].sort((a,b)=>cmp(a.b,b.b));
+const safe=s=>s.replace(/[\\/:*?"<>|\s]+/g,'_').slice(0,40);
+const pname=(o,n)=>`${o.b}_${safe(o.e.n).slice(0,16)}_${safe(o.zh)}_${n+1}.jpg`;
+function csv(){const c=s=>{s=String(s??'');if(/^[=+\-@\t]/.test(s))s="'"+s;return'"'+s.replace(/"/g,'""')+'"'},h=['種類','攤位','廠商','日文品名','中文說明','狀態','現場價格','上市日','規格','感想','關注度','照片數','照片檔名','出發前查到的資料','來源','記錄人'];
+ const L1=rows().map(o=>[KIND[o.k],o.b,o.e.n,o.ja,o.zh,vname(o.r,o.key),o.r.price,o.r.date,o.r.spec,o.r.note,lvn(o.r),(o.r.ph||[]).length,(o.r.ph||[]).map((_,n)=>pname(o,n)).join('; '),o.off,o.u,o.r.by]);
+ const Y={y:'有',s:'只有線索',n:'沒有',o:'賣完了'};const L2=EX.map(e=>{const r=R('b:'+e.id);return['攤位',e.b.join('・'),e.n,'',`新品：${Y[r.n]||'未問'}；限定品：${Y[r.l]||'未問'}`,exDone(e)?'問完了':has(r)?'問了一部分':'未問','','','',r.note,'',(r.ph||[]).length,'',LIM[e.l],e.u,r.by]});
+ return'\ufeff'+[h,...L1,...L2].map(r=>r.map(c).join(',')).join('\r\n')}
+async function report(){const rs=rows(),done=rs.filter(o=>has(o.r)||o.key[0]==='x'),bo=EX.filter(e=>{const r=R('b:'+e.id);return r.note||(r.ph||[]).length}),pics=async r=>{let h='';for(const p of r.ph||[]){const v=await getP(p).catch(()=>null);if(v)h+=`<img src="${await shrink(v,1000,.78)}" alt="">`}return h?`<div class="p">${h}</div>`:''};
+ const block=async o=>`<article><h3><span>${o.b}</span> ${esc(o.zh)}</h3>${o.ja?`<p lang="ja">${esc(o.ja)}</p>`:''}<p class="s">${esc(o.e.n)}・${vname(o.r,o.key)}${o.r.lv?`・關注度 ${lvn(o.r)}`:''}${o.r.by?`・${esc(o.r.by)}`:''}</p>${await pics(o.r)}<dl>${[['現場價格',o.r.price],['上市日',o.r.date],['規格',o.r.spec],['感想',o.r.note],['出發前資料',o.off]].filter(x=>x[1]).map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl></article>`;
+ let h='';for(const k of['N','L','F','X']){const l=done.filter(o=>o.k===k);if(!l.length)continue;h+=`<h2>${KIND[k]}（${l.length}）</h2>`;for(const o of l)h+=await block(o)}
+ if(bo.length){h+='<h2>攤位觀察</h2>';for(const e of bo){const r=R('b:'+e.id);h+=`<article><h3><span>${e.b.join('・')}</span> ${esc(e.n)}</h3>${await pics(r)}<p style="white-space:pre-wrap">${esc(r.note)}</p></article>`}}
+ const m1=rs.filter(o=>o.key[0]==='i'&&!has(o.r)),m2=EX.filter(e=>need(e)&&!exDone(e));
+ return`<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>釣りフェス2027 參訪報告</title><style>body{font:16px/1.65 "PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;color:#0b2a33;max-width:860px;margin:auto;padding:24px;overflow-wrap:anywhere}h1{margin:0}h2{border-bottom:3px solid #0b3f4d;margin-top:2em}h3{margin:0}h3 span{background:#0b3f4d;color:#fff;padding:0 .4em;border-radius:4px;-webkit-print-color-adjust:exact;print-color-adjust:exact}article{border-bottom:1px solid #c5d4d7;padding:14px 0;break-inside:avoid}p{margin:.2em 0}.s,dt{color:#48626a}.p{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin:8px 0}.p img{width:100%;border-radius:6px}dl{display:grid;grid-template-columns:6em 1fr;gap:2px 10px;margin:6px 0}dd{margin:0;white-space:pre-wrap}li{margin:.2em 0}</style><h1>釣りフェス 2027 in Yokohama 參訪報告</h1><p class="s">匯出日 ${now()}${cfg.by?`・${esc(cfg.by)}`:''}・記錄 ${done.length} 項</p>${h||'<p>還沒有紀錄。</p>'}<h2>還沒得到資訊的品項（${m1.length}）</h2><ul>${m1.map(o=>`<li>${o.b} ${esc(o.e.n)}：${esc(o.zh)}</li>`).join('')}</ul><h2>還沒問完的攤位（${m2.length}）</h2><p>${m2.map(e=>e.b[0]+' '+esc(e.n)).join('、')}</p></html>`}
+const crcT=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?n>>>1^0xedb88320:n>>>1;return n>>>0}),crc=u=>{let c=~0;for(const b of u)c=crcT[(c^b)&255]^c>>>8;return~c>>>0};
+function zip(files){const out=[],cd=[];let off=0;const te=new TextEncoder;for(const[n,data]of files){const nm=te.encode(n),d=typeof data==='string'?te.encode(data):data,c=crc(d),h=new DataView(new ArrayBuffer(30));h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x800,true);h.setUint16(12,0x5c36,true);h.setUint32(14,c,true);h.setUint32(18,d.length,true);h.setUint32(22,d.length,true);h.setUint16(26,nm.length,true);out.push(h.buffer,nm,d);const g=new DataView(new ArrayBuffer(46));g.setUint32(0,0x02014b50,true);g.setUint16(4,20,true);g.setUint16(6,20,true);g.setUint16(8,0x800,true);g.setUint16(14,0x5c36,true);g.setUint32(16,c,true);g.setUint32(20,d.length,true);g.setUint32(24,d.length,true);g.setUint16(28,nm.length,true);g.setUint32(42,off,true);cd.push(g.buffer,nm);off+=30+nm.length+d.length}
+ const cs=cd.reduce((n,x)=>n+x.byteLength,0),e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,cs,true);e.setUint32(16,off,true);return new Blob([...out,...cd,e.buffer],{type:'application/zip'})}
+const bytes=u=>{const s=atob(u.split(',')[1]),a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a};
+async function backup(){const photos={};for(const r of Object.values(rec))for(const p of r.ph||[]){const v=await getP(p).catch(()=>null);if(v)photos[p]=v}return JSON.stringify({app:'tf27',v:1,by:cfg.by,at:new Date().toISOString(),rec,photos})}
+let ready;function give(blob,name){const f=new File([blob],name,{type:blob.type}),u=URL.createObjectURL(f);ready={f,u};const touch=matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]});
+ const s=document.createElement('section');s.className='card';s.id='ready';s.innerHTML=`<h2>檔案好了</h2><p>${esc(name)}（${(f.size/1048576).toFixed(1)} MB）</p><div class="row">${touch?'<button class="btn main" data-share>分享或存檔</button>':''}<a class="btn ${touch?'':'main'}" href="${u}" download="${esc(name)}">下載</a></div>`;$('#ready')?.remove();$('#app').prepend(s);scrollTo(0,0);if(!touch)$('a[download]',s).click()}
+async function doExport(t,b){const o=b.textContent;b.disabled=true;b.textContent='準備中…';const n='釣りフェス2027_'+(cfg.by?safe(cfg.by)+'_':'')+now();try{
+ if(t==='html')give(new Blob([await report()],{type:'text/html'}),n+'_參訪報告.html');
+ if(t==='csv')give(new Blob([csv()],{type:'text/csv'}),n+'_表格.csv');
+ if(t==='json')give(new Blob([await backup()],{type:'application/json'}),n+'_合併檔.json');
+ if(t==='zip'){const fs=[['參訪報告.html',await report()],['表格.csv',csv()]];for(const o of rows())for(const[i,p]of(o.r.ph||[]).entries()){const v=await getP(p).catch(()=>null);if(v)fs.push(['照片/'+pname(o,i),bytes(v)])}for(const e of EX)for(const[i,p]of(R('b:'+e.id).ph||[]).entries()){const v=await getP(p).catch(()=>null);if(v)fs.push([`照片/${e.b[0]}_${safe(e.n)}_攤位_${i+1}.jpg`,bytes(v)])}const seen={};fs.forEach(f=>{const c=seen[f[0]]=(seen[f[0]]||0)+1;if(c>1)f[0]=f[0].replace(/(\.\w+)$/,`(${c})$1`)});give(zip(fs),n+'_整包.zip')}
+ if(t==='copy'){const x=rows().filter(o=>has(o.r)||o.key[0]==='x').map(o=>`【${KIND[o.k]}】${o.b} ${o.e.n}｜${o.zh}\n`+[['狀態',vname(o.r,o.key)],['價格',o.r.price],['上市',o.r.date],['規格',o.r.spec],['感想',o.r.note]].filter(y=>y[1]).map(y=>y.join('：')).join('\n')).concat(EX.filter(e=>R('b:'+e.id).note).map(e=>`【攤位】${e.b[0]} ${e.n}\n${R('b:'+e.id).note}`)).join('\n\n');if(!x)toast('還沒有紀錄可以複製');else{await navigator.clipboard.writeText(x);toast('已複製')}}
+ }catch(e){console.error(e);toast('匯出沒有成功，紀錄都還在。照片很多時請改用「匯出合併檔」或 CSV')}b.disabled=false;b.textContent=o}
+async function imp(file){let d;try{d=JSON.parse(await file.text());if(d.app!=='tf27'||!d.rec)throw 0}catch{return toast('這不是這個網站匯出的合併檔')}
+ let n=0,np=0;for(const[k,t]of Object.entries(d.rec)){if(!/^(i|b|x):[\w]+$/.test(k)||!t||typeof t!=='object'||(k[0]==='x'&&!EXM[t.x])||(k[0]==='b'&&!EXM[k.slice(2)]))continue;const m={...R(k)},who=t.by||d.by||'同事';
+  for(const f of['name','price','date','spec','note']){const a=m[f]||'',b=String(t[f]||'');if(!b||a.includes(b))continue;m[f]=!a||b.includes(a)?b:`${a}\n【${who}】${b}`}
+  for(const f of['st','n','l'])if(t[f]&&(!m[f]||m[f]==='none'||m[f]==='n'))m[f]=String(t[f]);if(t.lv&&!(m.lv>=t.lv))m.lv=String(t.lv);
+  if(k[0]==='x'){m.x??=t.x;m.k??=KIND[t.k]?t.k:'X';m.t0??=+t.t0||Date.now()}
+  for(const p of Array.isArray(t.ph)?t.ph:[]){if(!/^p\w+$/.test(p)||(m.ph||[]).includes(p))continue;const v=d.photos?.[p];if(!/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(v||''))continue;try{await setP(p,v);m.ph=[...(m.ph||[]),p];np++}catch{toast('手機空間不夠，有照片沒存進來')}}
+  m.ts=Date.now();m.by=[...new Set([m.by,t.by].filter(Boolean).join('、').split('、'))].join('、');rec[k]=m;n++}
+ if(save('rec',rec))toast(`併入 ${n} 筆紀錄、${np} 張照片`);draw()}
+
+/* 事件 */
+const pos={};let cur='';
+function draw(keep){const h=(location.hash||'#home').slice(1).split('/'),f=Object.hasOwn(P,h[0])?P[h[0]]:P.home,[t,b]=f(h[1]);const y=scrollY;$('#app').innerHTML=b;$('#ttl').textContent=t;document.title=t+'｜釣展攻略';const tab={item:'items',find:'log',ex:'booths',sched:'home',map:'home',info:'home'}[h[0]]||h[0];$('#dock').innerHTML=G.map(([u,n,p])=>`<a href="${u}"${u==='#'+tab?' aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">${p}</svg>${n}</a>`).join('');$('#back').hidden=G.some(g=>g[0]==='#'+h[0]);fillImgs($('#app'));if(keep)scrollTo(0,y)}
+addEventListener('scroll',()=>{pos[cur]=scrollY},{passive:true});
+history.scrollRestoration='manual';history.replaceState(1,'');let back=false;addEventListener('popstate',e=>{back=!!e.state;if(!back)history.replaceState(1,'')});addEventListener('hashchange',()=>{hide();$('#zoom').classList.remove('on');draw();const n=location.hash,y=back?pos[n]||0:0;cur=n;back=false;scrollTo(0,y)});
+const setF=o=>{Object.assign(flt,o);save('flt',flt)};
+$('#back').onclick=()=>history.length>1?history.back():location.hash='#home';$('#fast').onclick=()=>location.hash='#talk';
+$('#app').addEventListener('click',async e=>{const b=e.target.closest('button,[data-zoom]');if(!b)return;const d=b.dataset,h=location.hash.split('/'),key=b.closest('[data-key]')?.dataset.key;
+ if('zoom'in d){$('#zoom').innerHTML=`<img src="${b.src}" alt="照片放大">`;$('#zoom').classList.add('on');return}
+ for(const k of['k','h','s','bk','bh','day','only'])if(k in d){setF({[k]:d[k]});if(h[0]==='#booths'&&h[1])history.replaceState(1,'','#booths');return draw(1)}
+ if('miss'in d){setF({bk:'todo',bh:'',bq:''});location.hash='#booths';return}
+ if(d.star){star[d.star]?delete star[d.star]:star[d.star]=1;save('star',star);return draw(1)}
+ for(const k of['st','lv','n','l'])if(k in d&&key){put(key,{[k]:R(key)[k]===d[k]?'':d[k]});return draw(1)}
+ if(d.kind){put(key,{k:d.kind});return draw(1)}
+ if(d.add){const k='x:'+uid();put(k,{x:h[1],k:d.add,t0:Date.now()});const q=d.add==='N'?{n:'y'}:d.add==='L'?{l:'y'}:null;if(q)put('b:'+h[1],q);location.hash='#find/'+k.slice(2);return}
+ if(d.delp){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='再點一次移除';return}put(key,{ph:R(key).ph.filter(p=>p!==d.delp)});await delP(d.delp).catch(()=>{});return draw(1)}
+ if(d.delx){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='再點一次，刪除這筆和照片';return}const r=rec[d.delx];for(const p of r.ph||[])await delP(p).catch(()=>{});delete rec[d.delx];save('rec',rec);location.replace('#ex/'+r.x);return}
+ if(d.talk){const[x,y]=d.talk.split('.');return show(...TALK[x][1][y])}
+ if('find'in d){const i=ITM[h[1]];return show(`この商品を探しています。\n「${i.ja}」\nどこにありますか？`,`我在找這個商品：${i.zh}。請問在哪裡？`)}
+ if('ask'in d)return show('この商品について教えてください。\n① 価格はいくらですか？\n② 発売日はいつですか？\n③ 写真を撮ってもいいですか？\n\n紙か、このスマホのメモに\n書いてもらえると助かります。','請告訴我這個商品的：①價格 ②上市日 ③可不可以拍照。麻煩寫在紙上。');
+ if('newlim'in d)return show('① 新製品はどれですか？\n② 釣りフェス限定の商品はどれですか？\n\n指でさしてください。','①哪一個是新品？②哪一個是釣展限定？請用手指給我看。');
+ if(d.theme){cfg.theme=d.theme;save('cfg',cfg);look();return draw(1)}if(d.fs){cfg.fs=+d.fs;save('cfg',cfg);look();return draw(1)}
+ if(d.ex)return doExport(d.ex,b);
+ if('share'in d)navigator.share({files:[ready.f]}).catch(x=>{if(x.name!=='AbortError')toast('這支手機不能直接分享，請按下載')})});
+$('#zoom').onclick=()=>$('#zoom').classList.remove('on');addEventListener('keydown',e=>{if(e.key==='Escape'){hide();$('#zoom').classList.remove('on')}});
+let qt;$('#app').addEventListener('input',e=>{const t=e.target,d=t.dataset;
+ if(d.f){const k=t.closest('[data-key]').dataset.key;const ok=put(k,{[d.f]:t.value});const s=$('[data-saved]',t.closest('[data-key]'));if(s)s.textContent=ok?'已存在這支手機':'沒有存進去，請先匯出'}
+ if(d.cfg){cfg[d.cfg]=t.value;save('cfg',cfg)}
+ if(d.q){clearTimeout(qt);if(e.isComposing)return;qt=setTimeout(()=>{setF({[d.q]:t.value});draw(1);const n=$(`[data-q="${d.q}"]`);n.focus();n.setSelectionRange(n.value.length,n.value.length)},350)}});
+$('#app').addEventListener('compositionend',e=>{if(e.target.dataset.q)e.target.dispatchEvent(new Event('input',{bubbles:true}))});
+$('#app').addEventListener('change',async e=>{const t=e.target;if(t.dataset.ph){const f=[...t.files];if(!f.length)return;toast('處理照片中…');const at=location.hash;await addPhotos(t.dataset.ph,f);if(location.hash===at)draw(1)}if('imp'in t.dataset&&t.files[0])imp(t.files[0])});
+const look=()=>{const r=document.documentElement;cfg.theme==='auto'?r.removeAttribute('data-theme'):r.dataset.theme=cfg.theme;r.style.setProperty('--fs',cfg.fs+'px')};
+look();cur=location.hash;draw();setInterval(()=>{if(/^#?(home|sched)?$/.test(location.hash))draw(1)},60000);
+if('serviceWorker'in navigator&&location.protocol!=='file:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+</script>
+</body>
+</html>
